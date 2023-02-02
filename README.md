@@ -22,7 +22,7 @@ grade-calculator/
 ## Tecnologías
 
 ### Backend
-- Java 17+
+- Java 25+
 - Spring Boot 3.2
 - Spring Data JPA
 - H2 Database (desarrollo)
