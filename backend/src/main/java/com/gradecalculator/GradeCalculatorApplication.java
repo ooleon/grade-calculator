@@ -11,7 +11,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class GradeCalculatorApplication {
     
     public static void main(String[] args) {
-
+        IO.println(Runtime.version());
         SpringApplication.run(GradeCalculatorApplication.class, args);
     }
 }
